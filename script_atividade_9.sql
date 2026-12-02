@@ -330,4 +330,13 @@ FROM
 ORDER BY nota_avaliacao DESC
 LIMIT 4;
 
-
+--4
+SELECT c.nome AS cliente,
+       p.nome AS produto,
+       ca.quantidade,
+       ca.preco_unitario
+FROM carrinho ca
+INNER JOIN cliente c ON c.id_cliente = ca.fk_cliente
+INNER JOIN produto p ON p.id_produto = ca.fk_produto
+ORDER BY ca.preco_unitario DESC
+LIMIT 4;
