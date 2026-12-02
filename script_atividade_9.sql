@@ -340,3 +340,16 @@ INNER JOIN cliente c ON c.id_cliente = ca.fk_cliente
 INNER JOIN produto p ON p.id_produto = ca.fk_produto
 ORDER BY ca.preco_unitario DESC
 LIMIT 4;
+
+--1
+SELECT 
+    nome, 
+    marca, 
+    preco
+FROM 
+    produto
+WHERE 
+    preco < 900.00
+ORDER BY 
+    preco ASC;
+
